@@ -1,0 +1,20 @@
+{
+  "name": "antigravity-quota-monitor",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Lightweight real-time Antigravity quota monitor MCP App plugin.",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test test/parser.test.mjs",
+    "start": "node dist/server.cjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/ext-apps": "^1.0.1",
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "zod": "^3.25.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0"
+  }
+}

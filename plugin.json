@@ -2,6 +2,12 @@
   "name": "quota-monitor",
   "displayName": "额度监控 (Quota Monitor)",
   "version": "1.0.0",
+  "author": {
+    "name": "Hellycoion",
+    "url": "https://github.com/Hellycoion"
+  },
+  "repository": "https://github.com/Hellycoion/antigravity-quota-monitor",
+  "homepage": "https://github.com/Hellycoion/antigravity-quota-monitor",
   "description": "实时检测 Antigravity 各模型分组的 5 小时与周剩余额度、重置倒计时及近期消耗趋势（通过官方 agy CLI 静默轮询，不消耗模型额度）。",
   "logo": "assets/logo.svg",
   "suggestedPrompts": [
